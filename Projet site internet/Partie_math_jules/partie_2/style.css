@@ -1,0 +1,39 @@
+div /*balise div dans le texte html*/
+{
+  font-size: 9px; /*taille de la police*/
+  color: hotpink; /*couleur de la police*/
+}
+h1 /*tout les littre avec taille 1*/
+{
+  font-size: large; 
+  color: blue
+}
+table 
+{
+  width: 60%;
+  height: 200px;
+  text-align: center;
+  border-collapse: collapse;
+}
+td,table
+{
+  border: 1px solid mediumpurple; /* bordure dans le tableau */
+}
+thead 
+{
+    background-color: #333; /* arrière-plan du titre des colonnes*/
+    color: #fff;
+}
+
+#best /*balise nommée best*/
+{
+  color: red;
+}
+body
+{
+  background-color:#B0F2B6;/*couleur du fond de la page*/
+}
+.nsi /*balise nommée nsi*/
+{
+  color: blue; /* couleur du texte en bleu*/
+}

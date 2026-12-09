@@ -1,0 +1,35 @@
+body
+{
+  font-size: 21px;
+  margin: 40px;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAxHRyiwJdbDt7C80IbDR6sIk3H4oJLbxmmQ&usqp=CAU");/*image en fond*/
+  background-repeat: no-repeat;/*nombre de répétition*/
+  background-attachment: fixed; /*imgage fixe*/
+  background-position: top;/*position de l'image*/
+  background-color: lightblue/*couleur du fond*/
+}
+h1 /*toutes les balise h1*/
+{
+  margin-left: -10px;/*définie l'espace horizontal à gauche qui formera la marge à gauche de l'élément*/
+}
+p /*tous les paragraphe*/
+{
+  margin: 10px;/*définie la taille des marges sur les quatre côtés de l'élément*/
+  color: black;/*couleur du texte*/
+}
+
+span/*balise span dans le code html*/
+{
+  color: red;/*couleur du texte présent dans le span*/
+}
+a/*tous liens*/
+{
+  text-decoration: none;/*pas de décoration*/
+  color:#6600FF;/*couleur des lien*/
+  font-style: italic; /*forme de l'écriture => italique*/
+}
+a:hover/*lors du survol du lien*/
+{
+  text-decoration: underline;/*souligne le lien*/
+  color: forestgreen;/*le lien devient vert*/
+}

@@ -1,0 +1,52 @@
+body { /* mêmes propriétés css que pour la page principale (pas de marge et arrière-plan agréable)*/
+  padding: 0;
+  margin: 0;
+  background-color: #333;
+}
+
+
+#image {
+  position:absolute; /* permet de positionner l'image sans contrainte des autres éléments */
+  top: 10px; /* met l'image à une distance de 10px du haut de la page*/
+  z-index:5; /* permet de définir la couche de l'image (sur le titre et sous les mini-fenêtres)*/
+}
+
+path:hover {
+  fill: rgb(245,245,245) ; /* lorsqu'on survole les musiciens (balises path en html) leur couleur change */
+}
+
+.boite { /* on défini le style des trois mini-fenêtres */
+  display:none; /* cette propriété fait tout simplement disparaître l'élément */
+  padding: 15px; /* on met une marge intérieure avec le padding */
+  background-color: #F8F8FF; /* couleur de fond de la boîte => blanc*/
+  border-radius: 10%; /* on arrondi les coins */
+  position: absolute; /* même plus besoin de définir normalement*/
+  height: 250px; /* hauteur de la boîte*/
+  width: 400px; /* longueur*/
+  left: 35%; /* distance par rapport au bord gauche de l'écran */
+  top:30%; /* même chose par rapport au haut de l'écran*/
+  z-index: 6; /* on règle la couche, au dessus de tout le reste*/
+}
+
+.croix {
+  cursor: pointer; /* on change le type de curseur de souris en petite main */
+  font-size:35px; /* on règle la taille de la corix 'le X'*/
+  position: absolute;
+  right:20px; /* on le positionne près du bord droit*/
+}
+
+.musique { /* ces propriétés css ne servent qu'à positionner les commandes de la musique en haut à dorite*/
+  position: absolute;
+  top: 40px;
+  right:40px;
+}
+
+.titre { /* on paramètre le titre de la page*/
+  position: absolute;
+  color:white; /* couleur du texte*/
+  font-size: 50px; /* taille du texte*/
+  font-family : 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', 'Arial', 'sans - serif'; /* police du texte*/
+  top: 20px; /* ces 2 => en haut à gauche*/
+  left:20px;
+  z-index:4; /* la couche => tout en dessous */
+}

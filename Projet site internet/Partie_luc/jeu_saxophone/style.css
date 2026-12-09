@@ -1,0 +1,49 @@
+body {
+    margin: 0; /* permet de retirer les marges automatiques du bord de page */
+    margin-left: 15px;/* pose une marge sur la gauche de 15px*/
+    overflow: hidden; /* cache "l'ascenseur" de droite*/
+}
+
+.score { /* on règle l'affichage du score*/
+    position: absolute; /* voir toutes les autres fichiers css j'en ai marre de réécrire la même chose*/
+    font-size: 90px; /* taille du texte*/
+    right: 100px; /* ces 2 propriétés => on place le score en haut à droite*/
+    top: 100px;
+}
+
+.sol { /* on crée la ligne du sol*/
+    position: absolute;
+    height: 2px; /* très fin */
+    width: 100%; /* sur toute la longueur de la page */
+    background-color: black; /* ligne noire */
+    top: 600px; /* distance par rapport au haut de la page*/
+    z-index: 1; /* on le met tout dessous*/
+}
+
+.saxo { /* on paramètre le sax*/
+    width: 100px; /* hauteur et longueur de l'image*/
+    height:251px;
+    position: absolute;
+    left: 20%; /* distance par rapport à la gauche*/
+    top: 349px; /* same par rapport au haut */
+    z-index: 5; /* on le met tout devant*/
+}
+
+
+.cactus { /* on donne les infos par défaut du cactus*/
+    top: 470px; /* distance par rapport au haut de page*/
+    width: 96px; /* dimensions de l'image du cactus*/
+    height: 130px;
+    position: absolute;
+    left: 100%; /* le cactus commence hors de l'écran tout à droite*/
+    animation: glisse 4s linear forwards; /* on lui affecte une animation css toute fluide toute parfaite*/
+}
+
+@keyframes glisse { /* on défini une animation css qu'on nomme glisse et qui va faire se déplacer les cactus de gauche à droite*/
+    from { /* on commence tout à droite */
+        left: 100%
+    }
+    to { /* pour aller tout à gauche, au-delà de la bordure de l'écran*/
+        left: -50%;
+    }
+}
